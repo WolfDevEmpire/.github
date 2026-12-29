@@ -21,5 +21,6 @@ JavaScript & Python development from Pakistan.
 - Website: https://wolfdevempire.com
 - X: https://x.com/DonzaPk
 - Telegram: https://t.me/KingZiaAhmed
-
+- WhatsApp: https://whatsapp.com/channel/0029Vb9qcKfADTO7Q3Znru0m
+- Play Games And Earn Bitcoin: https://whatsapp.com/channel/0029Vb2t7bYJpe8npOsVXz3b
 Open for freelance work and open-source bounties.
